@@ -1,0 +1,78 @@
+# ── Claude Code ───────────────────────────────────────
+CLAUDE.md
+
+# ── Python ────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ── Environnements virtuels ───────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Distribution / Packaging ──────────────────────────
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+
+# ── PyInstaller ───────────────────────────────────────
+*.spec
+# Décommenter si le .spec est géré manuellement :
+# !ezbackup.spec
+
+# ── Tests & Couverture ────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# ── Mypy ──────────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ── Base de données locale ────────────────────────────
+*.sqlite
+*.sqlite3
+*.db
+
+# ── Logs applicatifs ──────────────────────────────────
+*.log
+logs/
+
+# ── Fichiers de sauvegarde générés (tests/dev) ────────
+*.zip
+*.tar.gz
+*.enc
+
+# ── OS ────────────────────────────────────────────────
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ── IDEs ──────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Variables d'environnement ─────────────────────────
+.env
+.env.local
